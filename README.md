@@ -41,7 +41,18 @@ This separation ensures testability, maintainability, and flexibility.
    ```bash
    git clone https://github.com/lpgtesoftsopensource/AspNetCoreWebApiCleanArch.git
 
-🤝 Contributing
+
+🛠️ Debugging in VS Code
+Depending on the extension you use in Visual Studio Code, debugging setup differs:
+
+Using the C# extension  
+You need to manually add a launch.json file under the .vscode folder to configure debugging.
+
+
+Using the C# Dev Kit extension  
+No launch.json file is required. Debugging works automatically without additional configuration, making setup simpler and faster.
+
+
 Contributions are welcome!
 Feel free to:
 
